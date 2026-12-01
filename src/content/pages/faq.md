@@ -15,7 +15,7 @@ parentMenu: About
   <br>
 * **What is a Housing Co-operative?**
 
-  A co-operative is a group of people who come together with a common purpose, in our case to provide long-term, affordable housing to our members. Our housing co-op (Earth Common Equity Housing Co-operative Limited) was established in 1986. During that time Earth co-op has remained committed to its purpose and principles. Earth co-op changed significantly in 2011 when Murundaka Cohousing Community was built and residents moved onsite, changing from a dispersed housing co-op model to a co-located model.\
+  A co-operative is a group of people who come together with a common purpose, in our case to provide long-term, affordable housing to our members. Our housing co-op (Earth Common Equity Rental Co-operative Limited) was established in 1986. During that time Earth co-op has remained committed to its purpose and principles. Earth co-op changed significantly in 2011 when Murundaka Cohousing Community was built and residents moved onsite, changing from a dispersed housing co-op model to a co-located model.\
   <br>
 * **What's the governance structure?**
 
