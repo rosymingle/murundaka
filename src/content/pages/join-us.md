@@ -7,7 +7,7 @@ parentMenu: About
 We’re excited that you’re considering membership in our vibrant and supportive cohousing community. Joining us involves several important steps, but please keep in mind that completing them does not guarantee membership. Here’s how to begin the process:
 <br><br>
 
-1. **INFO**\
+1. <span style="font-family: Mountains of Christmas, serif;">INFO</span>
    Interested in applying to live at Murundaka? First thing to do is to find out as much as you can about Murundaka, Cohousing and Common Equity Housing Limited (CEHL).
    <br><br>
 2. **ELIGIBILITY**\
