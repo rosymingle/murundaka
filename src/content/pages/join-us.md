@@ -13,7 +13,7 @@ We’re excited that you’re considering membership in our vibrant and supporti
 2. <span class="funky bold fs-30">ELIGIBILITY</span>\
    Check and make sure you meet the eligibility requirements of the CEHL program. CEHL is a co-operative, social- housing program so members must not exceed income and asset limits.
    <br><br>
-3. <span class="funky bold fs-30">TTEND</span>\
+3. <span class="funky bold fs-30">ATTEND</span>\
    Attend a CEHL information session information session. At this session you’ll gain a deeper understanding of co-operative housing, enabling you to determine if it aligns with your preferences.
    <br><br>
 4. <span class="funky bold fs-30">APPLY</span>\
